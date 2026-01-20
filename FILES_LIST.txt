@@ -1,0 +1,14 @@
+./.gitignore
+./ARCHITECTURE.md
+./CHEATSHEET.md
+./NEXT_STEPS.md
+./QUICK_START_RU.md
+./README.md
+./TASK_COMPLETION_REPORT.md
+./game/combat_classes.rpy
+./game/combat_system.rpy
+./game/editor.rpy
+./game/gui.rpy
+./game/options.rpy
+./game/screens.rpy
+./game/script.rpy
